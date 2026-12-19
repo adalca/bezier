@@ -17,7 +17,7 @@ Papers
 ------
 If you find this code useful, please cite the following paper, for which the code was developed:
 
-[Adrian V. Dalca](http://www.mit.edu/~adalca), [Giovanna Danagoulian](http://www.spl.harvard.edu/pages/People/gdan), [Ron Kikinis](http://www.spl.harvard.edu/pages/People/kikinis), [Ehud Schmidt](https://www.linkedin.com/in/ehud-schmidt-b3925b8/), [Polina Golland](https://people.csail.mit.edu/polina/)  
+[Adrian V. Dalca](https://adalca.github.io/), [Giovanna Danagoulian](http://www.spl.harvard.edu/pages/People/gdan), [Ron Kikinis](http://www.spl.harvard.edu/pages/People/kikinis), [Ehud Schmidt](https://www.linkedin.com/in/ehud-schmidt-b3925b8/), [Polina Golland](https://people.csail.mit.edu/polina/)  
 Segmentation of nerve bundles and ganglia in spine MRI using particle filters  
 MICCAI 2011
 
@@ -74,4 +74,4 @@ bezier.explore;
 
 Contact
 -------
-[Adrian Dalca](http://adalca.mit.edu)
+[Adrian Dalca](https://adalca.github.io/)
